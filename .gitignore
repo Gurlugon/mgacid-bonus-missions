@@ -1,0 +1,32 @@
+# Game images / dumps (never commit these)
+*.iso
+*.cso
+*.chd
+*.pbp
+*.zip
+
+# Emulator data / saves / states
+work/emu/
+memstick/
+*.ppst
+*.ppst.undo
+*.sav
+*.state
+SAVEDATA/
+PPSSPP_STATE/
+
+# Local build work / decompiled game data
+work/
+gcx_all/
+gcx_ntsc/
+gcx_jp/
+gcx_edit/
+gcx_*_verify/
+*.tmp.iso
+*.ui.tmp.iso
+
+# Python / OS junk
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store
