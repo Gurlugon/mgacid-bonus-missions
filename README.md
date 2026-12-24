@@ -2,7 +2,7 @@
 
 # Metal Gear AC!D: Bonus Missions
 
-Fan-made ROM hack patches for **Metal Gear Acid** (PSP) that replace the randomly selected, repeatable side missions for each of the 14 full stages with fixed mission sets: **Elimination, Sneaking, Lockdown & Trackdown**. 
+Fan-made ROM hack patches for **Metal Gear Acid** (PSP) that replace the randomly selected side missions for each of the 14 repeatable stages with fixed mission sets: **Elimination, Sneaking, Lockdown & Trackdown**. 
 
 Additionally, stages that previously didn't feature a certain objective type get a handmade mission of said type added to it. There are **15 custom missions** in total and some of them even reward you with an MGS3 Pack! 
 
