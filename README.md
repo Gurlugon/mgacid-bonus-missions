@@ -59,7 +59,7 @@ If you don't have your own save, you can get one from sites like [GameFAQs](http
   objective that is not native to the stage.
 * **Result text** (PAL/NTSC-U custom stages): `Custom Mission accomplished.` /
   `You're pretty good!`
-* **Map Select theme** and a matching (save) `ICON0.PNG` for each preset:
+* **Map Select theme** and a matching (game) `ICON0.PNG` for each preset:
   orange `ELIMINATION PACK`, dark cyan `SNEAKING PACK`, purple `LD/TD PACK`
   (NTSC-J native Lockdown uses `LOCKDOWN PACK`).
 * **NTSC-J** only switches between the native objective types and tags the
@@ -70,7 +70,7 @@ If you don't have your own save, you can get one from sites like [GameFAQs](http
 * These are fixed presets built with my Bonus Missions Patcher GUI; per-mission
   choices are baked into each patch. 
 * Every patch changes the intermission and/or stage scripts plus the Map
-  Select colours and save icon; the original disc is not touched.
+  Select colours and game icon; the original disc is not touched.
 
 ## Download info
 
