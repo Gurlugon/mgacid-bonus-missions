@@ -27,15 +27,15 @@ Native objectives are available in all regions. Custom missions (Custom Sneaking
 
 ## How to apply
 
-Use [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) in your browser (or
-another BPS-capable patcher):
+Use [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/), [PatchMyROM's BPS Patcher](https://patchmyrom.com/bps-patcher/) or
+another BPS-capable ROM patcher in your browser, or download [Floating IPS](https://www.romhacking.net/utilities/1040/):
 
-1. Open https://www.marcrobledo.com/RomPatcher.js/
+1. Open the BPS patcher of your choice
 2. Select your own unmodified ISO for the matching region as the **ROM file**.
 3. Select the matching `.bps` from `patches/<region>/` as the **Patch file**.
 4. Apply the patch, then download/save the patched ISO under a new name.
 
-Rom Patcher JS checks the BPS source checksum and will refuse a wrong-region,
+ROM patchers check the BPS source checksum and will refuse a wrong-region,
 wrong-version or already-patched ISO. The source ISO is never modified. 
 
 ## Recommended: use an endgame save
